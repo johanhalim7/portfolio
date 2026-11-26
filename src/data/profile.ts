@@ -6,7 +6,7 @@ export const profile: Profile = {
     id: "Software Engineer | Full-Stack Developer | QA Engineer | AI Engineer",
     en: "Software Engineer | Full-Stack Developer | QA Engineer | AI Engineer",
   },
-  location: "Kota Tangerang, Banten, Indonesia",
+  location: "Cirebon, Jawa Barat, Indonesia",
   email: "johanhalim.ai@gmail.com",
   phone: "(+62) 821-1788-6391",
   linkedin: "linkedin.com/in/johanhlm",
